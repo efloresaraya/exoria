@@ -240,6 +240,26 @@
     .cta-box .form-status { margin: 0; min-height: 1.4em; font-size: .95rem; }
     .form-status.ok { color: var(--accent); }
     .form-status.err { color: #ff9aa6; }
+
+    /* Áreas de desarrollo */
+    .ar-grid { display: grid; grid-template-columns: 360px 1fr; gap: 56px; align-items: center; }
+    .ar-chart { position: relative; width: 100%; max-width: 360px; margin: 0 auto; }
+    .ar-chart svg { width: 100%; height: auto; display: block; }
+    .ar-chart circle.seg { transition: stroke-width .2s, opacity .2s; cursor: pointer; }
+    .ar-center { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none; padding: 0 70px; }
+    .ar-center strong { display: block; font-family: "Space Grotesk", sans-serif; font-size: 1.6rem; line-height: 1.15; }
+    .ar-center span { color: var(--muted); font-size: .85rem; }
+    .ar-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .ar-list li { display: grid; grid-template-columns: 12px 1fr; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); transition: border-color .2s, transform .2s; cursor: default; }
+    .ar-list li.on { border-color: var(--c); transform: translateY(-2px); }
+    .ar-list i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); margin-top: 5px; }
+    .ar-list b { display: block; font-size: .98rem; }
+    .ar-list p { color: var(--muted); font-size: .86rem; margin-top: 2px; }
+    .ar-list small { display: block; color: var(--text); opacity: .7; font-size: .78rem; margin-top: 6px; }
+    .ar-note { color: var(--muted); font-size: .82rem; margin-top: 20px; }
+    @media (max-width: 960px) { .ar-grid { grid-template-columns: 1fr; gap: 36px; } }
+    @media (max-width: 560px) { .ar-list { grid-template-columns: 1fr; } }
+
     .alt-contact { margin-top: 36px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: .92rem; }
     .alt-contact a { color: var(--accent); font-weight: 500; }
     .alt-contact a:hover { text-decoration: underline; }
@@ -315,6 +335,7 @@
         <li><a href="#problemas">El problema</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#soluciones">Soluciones</a></li>
+        <li><a href="#areas">Áreas</a></li>
         <li><a href="#proceso">Cómo trabajamos</a></li>
         <li><a href="#porque">Por qué ExorIA</a></li>
         <li><a href="#equipo">Equipo</a></li>
@@ -527,8 +548,27 @@
       </div>
     </section>
 
+    <!-- ÁREAS -->
+    <section id="areas">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Áreas de desarrollo</span>
+          <h2>Dónde la IA de bajo costo resuelve más</h2>
+          <p>Nuestro foco inicial: problemas concretos que se resuelven con sensores, cámaras embebidas y software liviano, sin grandes inversiones.</p>
+        </div>
+        <div class="ar-grid reveal">
+          <div class="ar-chart">
+            <svg viewBox="0 0 220 220" id="arDonut" role="img" aria-label="Gráfico circular de las seis áreas de desarrollo por prioridad"></svg>
+            <div class="ar-center"><div><strong>6 áreas</strong><span>foco inicial</span></div></div>
+          </div>
+          <ul class="ar-list" id="arList"></ul>
+        </div>
+        <p class="ar-note reveal">El tamaño de cada área en el gráfico indica su prioridad para ExorIA: impacto, bajo costo y rapidez para llegar a un piloto.</p>
+      </div>
+    </section>
+
     <!-- PROCESO -->
-    <section id="proceso">
+    <section id="proceso" class="alt">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">Cómo trabajamos</span>
@@ -545,7 +585,7 @@
     </section>
 
     <!-- POR QUÉ -->
-    <section id="porque" class="alt">
+    <section id="porque">
       <div class="wrap why">
         <div class="reveal">
           <div class="section-head" style="margin-bottom:32px">
@@ -571,7 +611,7 @@
     </section>
 
     <!-- EQUIPO -->
-    <section id="equipo">
+    <section id="equipo" class="alt">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">Equipo</span>
@@ -814,6 +854,44 @@
       }
       init(); draw();
       addEventListener('resize', () => { init(); if (reduce) draw(); });
+    })();
+  
+    // Áreas de desarrollo: gráfico circular
+    (() => {
+      const AREAS = [
+        { n: 'Mantenimiento predictivo', p: 'Detecta fallas en motores y bombas antes de que paren la producción.', h: 'Desde ~US$ 25 por equipo', v: 88, c: '#338ced' },
+        { n: 'Inspección visual', p: 'Cámaras embebidas que detectan defectos y cuentan productos en la línea.', h: 'Desde ~US$ 30 por cámara', v: 84, c: '#e76624' },
+        { n: 'Optimización de operaciones', p: 'Turnos, rutas y producción planificados con algoritmos, no a mano.', h: 'Solo software', v: 83, c: '#00a888' },
+        { n: 'Energía eléctrica', p: 'Consumos por equipo, armónicos y multas evitables a la vista.', h: 'Desde ~US$ 40 por tablero', v: 80, c: '#d28e05' },
+        { n: 'Agro: riego y heladas', p: 'Riego según el suelo y alertas tempranas de heladas.', h: 'Desde ~US$ 20 por nodo', v: 75, c: '#e24d8b' },
+        { n: 'Cadena de frío', p: 'Avisos de cortes de frío y compresores que fallan o gastan de más.', h: 'Desde ~US$ 20 por cámara', v: 73, c: '#0aac23' },
+      ];
+      const svg = document.getElementById('arDonut'), list = document.getElementById('arList');
+      if (!svg) return;
+      const NS = 'http://www.w3.org/2000/svg', total = AREAS.reduce((a, b) => a + b.v, 0), GAP = 0.9;
+      let acc = 0;
+      const segs = AREAS.map((a, i) => {
+        const len = a.v / total * 100;
+        const c = document.createElementNS(NS, 'circle');
+        Object.entries({ cx: 110, cy: 110, r: 82, fill: 'none', stroke: a.c, 'stroke-width': 30, pathLength: 100,
+          'stroke-dasharray': `${len - GAP} ${100 - len + GAP}`, 'stroke-dashoffset': -acc, transform: 'rotate(-90 110 110)', class: 'seg' })
+          .forEach(([k, v]) => c.setAttribute(k, v));
+        const t = document.createElementNS(NS, 'title'); t.textContent = a.n; c.appendChild(t);
+        svg.appendChild(c); acc += len;
+        const li = document.createElement('li'); li.style.setProperty('--c', a.c);
+        li.innerHTML = `<i></i><div><b>${a.n}</b><p>${a.p}</p><small>${a.h}</small></div>`;
+        list.appendChild(li);
+        return { c, li };
+      });
+      const focus = k => segs.forEach((s, i) => {
+        const on = i === k;
+        s.c.setAttribute('stroke-width', on ? 38 : 30);
+        s.c.style.opacity = k === null || on ? 1 : .35;
+        s.li.classList.toggle('on', on);
+      });
+      segs.forEach((s, i) => {
+        [s.c, s.li].forEach(e => { e.addEventListener('mouseenter', () => focus(i)); e.addEventListener('mouseleave', () => focus(null)); });
+      });
     })();
   </script>
 </body>
