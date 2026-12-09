@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ExorIA — Inteligencia artificial que trabaja para tu empresa</title>
-  <meta name="description" content="ExorIA desarrolla soluciones de inteligencia artificial en software y hardware: automatización, agentes de IA, IA embebida, visión por computadora e IoT." />
+  <meta name="description" content="ExorIA desarrolla soluciones de inteligencia artificial de bajo costo para la industria: adquiere, procesa y transforma datos de forma local, sin nube ni servicios externos, y genera entregables automáticos para tomar decisiones." />
   <meta property="og:title" content="ExorIA" />
-  <meta property="og:description" content="Inteligencia artificial que trabaja para tu empresa." />
+  <meta property="og:description" content="IA industrial de bajo costo: datos procesados en el equipo, sin nube, convertidos en decisiones." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="assets/exoria-icono.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/exoria-icono.svg" />
@@ -93,9 +93,12 @@
     /* Sections */
     section { padding: 100px 0; }
     .section-head { max-width: 680px; margin-bottom: 56px; }
+    #problemas .section-head { max-width: 820px; }
     .kicker { color: var(--accent); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; }
     .section-head h2 { font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.15; margin: 12px 0 16px; }
     .section-head p { color: var(--muted); font-size: 1.05rem; }
+    .section-head p.problem-statement { color: var(--text); font-size: 1.15rem; line-height: 1.6; border-left: 3px solid var(--accent); padding-left: 18px; }
+    .problem-statement strong { color: var(--accent); font-weight: 600; }
 
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .card {
@@ -350,17 +353,17 @@
     <section class="hero">
       <canvas id="neural" aria-hidden="true"></canvas>
       <div class="wrap">
-        <span class="eyebrow reveal"><span class="dot"></span> Startup de inteligencia artificial</span>
+        <span class="eyebrow reveal"><span class="dot"></span> IA industrial · local y sin nube</span>
         <h1 class="reveal">Inteligencia artificial que <span class="grad">trabaja para tu empresa</span>.</h1>
-        <p class="lead reveal">Soluciones de inteligencia artificial para la industria, basadas en un datalogger con un microcontrolador de bajo costo y alta capacidad de procesamiento: captura los datos, los transforma en información útil y genera entregables listos para tomar decisiones.</p>
+        <p class="lead reveal">Soluciones de inteligencia artificial para la industria, basadas en un datalogger con un microcontrolador de bajo costo y alta capacidad de procesamiento: captura los datos, los transforma en información útil y genera entregables listos para tomar decisiones. Todo en el mismo equipo, sin nube ni servicios externos.</p>
         <div class="hero-cta reveal">
           <a href="#contacto" class="btn btn-primary">Contáctanos →</a>
           <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
         </div>
         <div class="stats reveal">
-          <div class="stat"><strong class="grad">Software</strong><span>automatización y agentes</span></div>
-          <div class="stat"><strong class="grad">Hardware</strong><span>IA embebida e IoT</span></div>
-          <div class="stat"><strong class="grad">De punta a punta</strong><span>prototipo → producción</span></div>
+          <div class="stat"><strong class="grad">Bajo costo</strong><span>microcontrolador de alta capacidad</span></div>
+          <div class="stat"><strong class="grad">Local</strong><span>sin nube ni servicios externos</span></div>
+          <div class="stat"><strong class="grad">Entregables</strong><span>del dato a la decisión, automático</span></div>
         </div>
       </div>
     </section>
@@ -370,8 +373,8 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">El problema</span>
-          <h2>Sensores que detectan, nubes que entienden</h2>
-          <p>La industria ya usa sensores para anticipar fallas, pero la inteligencia de verdad vive lejos del equipo: en servidores caros y conectados. ExorIA pone esa comprensión dentro del sensor.</p>
+          <h2>Datos industriales que no llegan a ser decisiones</h2>
+          <p class="problem-statement">Las industrias no cuentan con soluciones de bajo costo y alta capacidad para adquirir, procesar y transformar sus datos <strong>de forma local, sin depender de la nube ni de servicios externos</strong>, y convertirlos automáticamente en información y entregables útiles para tomar decisiones.</p>
         </div>
 
         <div class="compare reveal">
@@ -379,23 +382,25 @@
             <span class="pill">Hoy</span>
             <h3>Soluciones actuales</h3>
             <ul class="x-list">
-              <li>El sensor solo dice "normal" o "anómalo"</li>
-              <li>El diagnóstico requiere nube o servidores con GPU</li>
+              <li>Datos crudos que alguien tiene que revisar</li>
+              <li>El análisis depende de la nube y de servicios externos</li>
               <li>Sin conexión, no hay inteligencia</li>
-              <li>Un modelo distinto para cada máquina</li>
+              <li>Equipos y suscripciones de alto costo</li>
+              <li>Informes armados a mano, días después</li>
               <li>Los datos salen de la planta</li>
             </ul>
           </div>
           <div class="compare-arrow" aria-hidden="true">→</div>
           <div class="compare-col highlight">
             <span class="pill pill-accent">Con ExorIA</span>
-            <h3>IA completa en el dispositivo</h3>
+            <h3>Un datalogger inteligente y local</h3>
             <ul class="check-list">
-              <li>El sensor detecta, identifica la causa y la explica</li>
-              <li>Corre en microcontroladores de bajo costo</li>
-              <li>Funciona sin conexión, en cualquier faena</li>
-              <li>Un modelo compacto que se adapta a muchos equipos</li>
-              <li>Los datos se quedan en el equipo</li>
+              <li>Adquiere, procesa y transforma los datos en el mismo equipo</li>
+              <li>Microcontrolador de bajo costo y alta capacidad</li>
+              <li>Sin nube ni servicios externos: funciona en cualquier faena</li>
+              <li>Detecta, identifica la causa y la explica</li>
+              <li>Genera informes y entregables automáticamente</li>
+              <li>Los datos se quedan en la planta</li>
             </ul>
           </div>
         </div>
@@ -429,8 +434,8 @@
           </article>
           <article class="card reveal">
             <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-            <h3>Una IA para muchas máquinas</h3>
-            <p>Los modelos tradicionales se entrenan para una sola máquina. Un modelo de lenguaje compacto se adapta a distintos equipos con menos datos y menos esfuerzo.</p>
+            <h3>Entregables automáticos</h3>
+            <p>Hoy alguien descarga los datos, arma planillas y escribe el informe. El datalogger entrega reportes, indicadores y alertas listos para decidir, sin trabajo manual.</p>
           </article>
         </div>
 
@@ -447,7 +452,7 @@
         <div class="section-head reveal">
           <span class="kicker">Áreas de desarrollo</span>
           <h2>Dónde la IA de bajo costo resuelve más</h2>
-          <p>Nuestro foco inicial: problemas concretos que se resuelven con sensores, cámaras embebidas y software liviano, sin grandes inversiones.</p>
+          <p>Nuestro foco inicial: problemas concretos que se resuelven procesando los datos en el mismo lugar donde se generan, con sensores y cámaras de bajo costo, sin nube ni grandes inversiones.</p>
         </div>
         <div class="ar-grid reveal">
           <div class="ar-chart">
@@ -465,24 +470,24 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">Servicios</span>
-          <h2>IA en software y en hardware</h2>
-          <p>Automatizamos procesos en la nube y llevamos inteligencia a los equipos físicos. Elegimos la combinación que tu problema necesita.</p>
+          <h2>Del dato a la decisión</h2>
+          <p>Nuestro núcleo es el procesamiento local en hardware de bajo costo. Lo completamos con software que automatiza informes y procesos, sin depender de servicios externos.</p>
         </div>
         <div class="grid-3">
           <article class="card reveal">
             <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div><span class="pill">Software</span></div>
-            <h3>Automatización de procesos</h3>
-            <p>Automatizamos tareas repetitivas con flujos que leen documentos, correos y plataformas, para que tu equipo dedique su tiempo a lo importante.</p>
+            <h3>Informes y procesos automáticos</h3>
+            <p>Convertimos los datos en informes, indicadores y documentos listos, y automatizamos tareas repetitivas para que tu equipo dedique su tiempo a decidir.</p>
           </article>
           <article class="card reveal">
             <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"/></svg></div><span class="pill">Hardware</span></div>
-            <h3>IA embebida (Edge AI)</h3>
-            <p>Llevamos modelos de IA, incluidos modelos de lenguaje, a microcontroladores y dispositivos de bajo consumo. Sin nube, con baja latencia y con los datos dentro del equipo.</p>
+            <h3>Datalogger inteligente (IA embebida)</h3>
+            <p>Adquisición y procesamiento de datos con modelos de IA, incluidos modelos de lenguaje, dentro de microcontroladores de bajo costo. Sin nube, con baja latencia y con los datos dentro del equipo.</p>
           </article>
           <article class="card reveal">
             <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="12" rx="3"/><path d="M9 21h6M12 17v4M9 10h.01M15 10h.01M9.5 13.5c1.5 1 3.5 1 5 0"/></svg></div><span class="pill">Software</span></div>
             <h3>Agentes y asistentes de IA</h3>
-            <p>Asistentes conectados a tu información y herramientas internas para atender clientes, apoyar a tu equipo y ejecutar tareas de punta a punta.</p>
+            <p>Asistentes que responden preguntas sobre tus datos y equipos, y que pueden correr en tus propios servidores o dispositivos, sin servicios externos.</p>
           </article>
           <article class="card reveal">
             <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 012-2h2l2-2h6l2 2h2a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><circle cx="12" cy="13" r="4"/></svg></div><span class="pill">Hardware</span></div>
@@ -594,17 +599,17 @@
           </div>
           <ul class="checklist">
             <li><div><strong>Base en investigación</strong><span>Métodos sólidos y evaluados, no solo modas tecnológicas.</span></div></li>
-            <li><div><strong>Soluciones a la medida</strong><span>Diseñamos alrededor de tu contexto, no al revés.</span></div></li>
+            <li><div><strong>Bajo costo, alta capacidad</strong><span>Hardware accesible que se instala en muchos equipos, no en uno solo.</span></div></li>
             <li><div><strong>Transparencia total</strong><span>Sabes qué hace el modelo, cuánto cuesta y cómo se mide.</span></div></li>
-            <li><div><strong>Tus datos, protegidos</strong><span>Privacidad y seguridad como requisito, no como extra.</span></div></li>
+            <li><div><strong>Local y sin dependencias</strong><span>Procesamos en tus equipos: sin nube, sin servicios externos y con tus datos protegidos.</span></div></li>
           </ul>
         </div>
         <div class="panel reveal" aria-hidden="true">
           <div class="bar"><i></i><i></i><i></i></div>
 <pre><span class="k">proyecto</span>: <span class="v">"ExorIA × tu empresa"</span>
 <span class="k">etapa</span>:    <span class="v">descubrir → prototipar → escalar</span>
-<span class="k">objetivo</span>: <span class="v">reducir tiempo operativo</span>
-<span class="k">métrica</span>:  <span class="v">horas ahorradas / mes</span>
+<span class="k">datos</span>:    <span class="v">procesados en el equipo · sin nube</span>
+<span class="k">salida</span>:   <span class="v">informes y alertas automáticas</span>
 <span class="k">estado</span>:   <span class="v">● listo para empezar</span></pre>
         </div>
       </div>
