@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" role="img" aria-label="ExorIA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" role="img" aria-label="NoxdrIA">
 <defs>
   <linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="4" y1="56" x2="60" y2="4"><stop offset="0" stop-color="#10b98e"/><stop offset=".55" stop-color="#1a9fd6"/><stop offset="1" stop-color="#4b5df0"/></linearGradient>
   <linearGradient id="ah" gradientUnits="userSpaceOnUse" x1="1" y1="0" x2="63" y2="0"><stop offset="0" stop-color="#10b98e" stop-opacity="0"/><stop offset=".22" stop-color="#10b98e"/><stop offset=".78" stop-color="#4b5df0"/><stop offset="1" stop-color="#4b5df0" stop-opacity="0"/></linearGradient>
-  <linearGradient id="aia" gradientUnits="userSpaceOnUse" x1="192" y1="0" x2="266" y2="0"><stop offset="0" stop-color="#10b98e"/><stop offset="1" stop-color="#4b5df0"/></linearGradient>
+  <linearGradient id="aia" gradientUnits="userSpaceOnUse" x1="249" y1="0" x2="323" y2="0"><stop offset="0" stop-color="#10b98e"/><stop offset="1" stop-color="#4b5df0"/></linearGradient>
   <filter id="aglow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <clipPath id="asky"><path d="M0 0H64V50Q32 40 0 50Z"/></clipPath>
 </defs><g>

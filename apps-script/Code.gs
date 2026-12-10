@@ -1,5 +1,5 @@
 /**
- * ExorIA — receptor del formulario de contacto del sitio web.
+ * NoxdrIA — receptor del formulario de contacto del sitio web.
  *
  * Guarda cada mensaje en la hoja "Contactos" de esta planilla y avisa por correo.
  * Se instala desde la planilla: Extensiones → Apps Script.
@@ -55,7 +55,7 @@ function doPost(e) {
 
 // Permite comprobar en el navegador que la aplicación web está activa.
 function doGet() {
-  return json_({ ok: true, service: 'ExorIA contacto' });
+  return json_({ ok: true, service: 'NoxdrIA contacto' });
 }
 
 function getSheet_() {
@@ -88,10 +88,10 @@ function notify_(d) {
   const options = {
     to: to,
     replyTo: d.correo,
-    subject: 'Nuevo contacto ExorIA: ' + d.nombre + (d.empresa ? ' (' + d.empresa + ')' : ''),
-    htmlBody: '<p>Llegó un nuevo mensaje desde el sitio web de ExorIA:</p><table>' + rows + '</table>' +
+    subject: 'Nuevo contacto NoxdrIA: ' + d.nombre + (d.empresa ? ' (' + d.empresa + ')' : ''),
+    htmlBody: '<p>Llegó un nuevo mensaje desde el sitio web de NoxdrIA:</p><table>' + rows + '</table>' +
               '<p style="color:#888">Responde este correo para contestarle directamente.</p>',
-    name: 'Sitio web ExorIA'
+    name: 'Sitio web NoxdrIA'
   };
   if (CC) options.cc = CC;
   MailApp.sendEmail(options);
@@ -104,7 +104,7 @@ function json_(obj) {
 // Ejecútala una vez desde el editor para autorizar los permisos y probar el envío.
 function probar() {
   doPost({ parameter: {
-    nombre: 'Prueba ExorIA', empresa: 'Empresa de prueba', correo: Session.getEffectiveUser().getEmail(),
+    nombre: 'Prueba NoxdrIA', empresa: 'Empresa de prueba', correo: Session.getEffectiveUser().getEmail(),
     industria: 'Minería', necesidad: 'Ambos', mensaje: 'Mensaje de prueba del formulario.',
     pagina: 'prueba', ts: String(Date.now() - 10000)
   } });

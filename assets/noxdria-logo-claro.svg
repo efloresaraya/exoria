@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362 84" role="img" aria-label="ExorIA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 84" role="img" aria-label="NoxdrIA">
 <defs>
   <linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="4" y1="56" x2="60" y2="4"><stop offset="0" stop-color="#10b98e"/><stop offset=".55" stop-color="#1a9fd6"/><stop offset="1" stop-color="#4b5df0"/></linearGradient>
   <linearGradient id="ah" gradientUnits="userSpaceOnUse" x1="1" y1="0" x2="63" y2="0"><stop offset="0" stop-color="#10b98e" stop-opacity="0"/><stop offset=".22" stop-color="#10b98e"/><stop offset=".78" stop-color="#4b5df0"/><stop offset="1" stop-color="#4b5df0" stop-opacity="0"/></linearGradient>
-  <linearGradient id="aia" gradientUnits="userSpaceOnUse" x1="192" y1="0" x2="266" y2="0"><stop offset="0" stop-color="#10b98e"/><stop offset="1" stop-color="#4b5df0"/></linearGradient>
+  <linearGradient id="aia" gradientUnits="userSpaceOnUse" x1="249" y1="0" x2="323" y2="0"><stop offset="0" stop-color="#10b98e"/><stop offset="1" stop-color="#4b5df0"/></linearGradient>
   <filter id="aglow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <clipPath id="asky"><path d="M0 0H64V50Q32 40 0 50Z"/></clipPath>
 </defs>
@@ -16,8 +16,8 @@
   <circle cx="54" cy="8" r="5.6" fill="#4b5df0"/>
 </g></g>
 <g transform="translate(98 34)"><g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-  <g stroke="#0e1424"><path d="M5.5 20H45.5A20 20 0 1 0 40.8 32.9"/><path d="M62.5 0L87.5 40M87.5 0L62.5 40"/><circle cx="124.5" cy="20" r="20"/><path d="M161.5 40V19Q161.5 0 182 0"/></g>
-  <g stroke="url(#aia)"><path d="M199.5 0V40"/><circle cx="238.5" cy="20" r="20"/><path d="M258.5 0V40"/></g>
+  <g stroke="#0e1424"><path d="M5.5 0V40M5.5 20A20 20 0 0 1 45.5 20V40"/><circle cx="82.5" cy="20" r="20"/><path d="M119.5 0L144.5 40M144.5 0L119.5 40"/><circle cx="181.5" cy="20" r="20"/><path d="M201.5 -26V40"/><path d="M218.5 40V19Q218.5 0 239 0"/></g>
+  <g stroke="url(#aia)"><path d="M256.5 0V40"/><circle cx="295.5" cy="20" r="20"/><path d="M315.5 0V40"/></g>
 </g>
-<circle cx="199.5" cy="-18" r="6.8" fill="#10b98e"/></g>
+<circle cx="256.5" cy="-18" r="6.8" fill="#10b98e"/></g>
 </svg>

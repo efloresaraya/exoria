@@ -4,7 +4,7 @@ El formulario del sitio envía cada mensaje a un script de Google que lo guarda 
 
 ## 1. Crear la planilla
 1. Entra a https://sheets.new con la cuenta de Google donde quieres recibir los mensajes.
-2. Ponle de nombre **ExorIA – Contactos**.
+2. Ponle de nombre **NoxdrIA – Contactos**.
 
 ## 2. Pegar el script
 1. En la planilla: **Extensiones → Apps Script**.
@@ -20,7 +20,7 @@ El formulario del sitio envía cada mensaje a un script de Google que lo guarda 
 ## 4. Publicar como aplicación web
 1. **Implementar → Nueva implementación**.
 2. En el engranaje de "Seleccionar tipo", elige **Aplicación web**.
-3. Descripción: `Formulario ExorIA`.
+3. Descripción: `Formulario NoxdrIA`.
 4. **Ejecutar como:** Yo.
 5. **Quién tiene acceso:** Cualquier persona.
 6. **Implementar** y copia la **URL de la aplicación web** (termina en `/exec`).
