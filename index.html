@@ -138,7 +138,7 @@
     .tag { display: inline-block; font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-2); margin-bottom: 12px; }
     .muted { color: var(--muted); font-weight: 500; font-size: .7em; }
     .feature {
-      display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center;
+      display: grid; grid-template-columns: 1.05fr 1fr; gap: 32px; align-items: center;
       padding: 44px; margin-bottom: 20px; border-radius: 24px; border: 1px solid #34406a;
       background: radial-gradient(circle at 90% 50%, rgba(124,240,208,.12), transparent 55%), var(--card);
     }
@@ -147,7 +147,14 @@
     .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
     .chips li { font-size: .82rem; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--text); background: rgba(11,15,26,.5); }
     .feature-links { display: flex; gap: 12px; flex-wrap: wrap; }
-    .chip-art svg { width: 100%; max-width: 280px; display: block; margin: 0 auto; filter: drop-shadow(0 0 40px rgba(124,240,208,.18)); }
+    .placa { min-width: 0; }
+    .placa-3d { position: relative; aspect-ratio: 1.22; }
+    .placa-3d img, .placa-3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .placa-3d.lista img { display: none; }
+    .placa figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; color: var(--muted); font-size: .82rem; }
+    .placa figcaption span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; background: var(--accent); }
+    .placa figcaption .p-out::before { background: var(--accent-2); }
+    .placa figcaption small { flex-basis: 100%; text-align: center; font-size: .76rem; opacity: .75; }
     .solutions { grid-template-columns: repeat(2, 1fr); }
     .solutions .card { display: flex; flex-direction: column; }
     .solutions .card p { flex: 1; }
@@ -169,6 +176,8 @@
 
     /* Why */
     .why { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .why > * { min-width: 0; }
+    .panel pre { white-space: pre-wrap; }
     .checklist { list-style: none; display: grid; gap: 18px; }
     .checklist li { display: flex; gap: 14px; }
     .checklist li::before {
@@ -283,7 +292,6 @@
       .grid-3, .steps { grid-template-columns: 1fr 1fr; }
       .why, .feature, .compare { grid-template-columns: 1fr; }
       .compare-arrow { transform: rotate(90deg); }
-      .chip-art { display: none; }
       .team { grid-template-columns: 1fr; }
     }
     @media (max-width: 1100px) { .nav-links { gap: 20px; font-size: .9rem; } }
@@ -521,26 +529,20 @@
           <div>
             <span class="tag">Producto insignia · IA en el borde</span>
             <h3>CTLE <span class="muted">— Compressed Tensor–LUT Engine</span></h3>
-            <p>Ejecuta modelos de lenguaje directamente dentro de un microcontrolador ESP32-P4, sin nube ni conexión a internet. Comprime los pesos del modelo con libros de códigos aprendidos y hace la inferencia en streaming, para llevar IA a dispositivos de bajo costo y bajo consumo.</p>
+            <p>Ejecuta modelos de lenguaje directamente dentro de un dispositivo embebido de bajo costo, sin nube ni conexión a internet. Comprime los pesos del modelo con libros de códigos aprendidos y hace la inferencia en streaming, para llevar IA a equipos pequeños y de bajo consumo.</p>
             <ul class="chips">
               <li>LLM en microcontroladores</li><li>Sin internet · privacidad total</li><li>Bajo consumo</li><li>IoT</li>
             </ul>
             <div class="feature-links">
-              <a class="btn btn-primary" href="https://github.com/efloresaraya/ctle-esp32p4" target="_blank" rel="noopener">Ver en GitHub →</a>
-              <a class="btn btn-ghost" href="https://doi.org/10.1109/LES.2026.3759229" target="_blank" rel="noopener">Publicado en IEEE ESL 2026</a>
+              <a class="btn btn-primary" href="https://doi.org/10.1109/LES.2026.3759229" target="_blank" rel="noopener">Leer el paper · IEEE ESL 2026 →</a>
             </div>
           </div>
-          <div class="chip-art" aria-hidden="true">
-            <svg viewBox="0 0 220 220">
-              <defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cf0d0"/><stop offset="1" stop-color="#7aa2ff"/></linearGradient></defs>
-              <g stroke="#34406a" stroke-width="3">
-                <path d="M70 30v25M95 30v25M120 30v25M145 30v25M70 165v25M95 165v25M120 165v25M145 165v25M30 70h25M30 95h25M30 120h25M30 145h25M165 70h25M165 95h25M165 120h25M165 145h25"/>
-              </g>
-              <rect x="55" y="55" width="110" height="110" rx="16" fill="#0b0f1a" stroke="url(#cg)" stroke-width="3"/>
-              <text x="110" y="105" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="url(#cg)">CTLE</text>
-              <text x="110" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#9aa4bd">ESP32-P4 · LLM</text>
-            </svg>
-          </div>
+          <figure class="placa">
+            <div class="placa-3d" id="placa3d" role="img" aria-label="Dibujo en 3D de una placa electrónica con un chip NoxdrIA al centro: los datos entran por un lado y el reporte sale por el otro">
+              <img src="assets/placa.webp" alt="" width="960" height="787" loading="lazy" />
+            </div>
+            <figcaption><span class="p-in">Entran los datos</span><span class="p-out">Sale el reporte</span><small>Dibujo esquemático</small></figcaption>
+          </figure>
         </article>
 
         <div class="grid-3 solutions">
@@ -548,19 +550,16 @@
             <span class="tag">Optimización inteligente</span>
             <h3>MPHBS</h3>
             <p>Metaheurística híbrida guiada por aprendizaje por refuerzo (SARSA) para resolver problemas de optimización complejos, como el diseño de filtros digitales.</p>
-            <a class="more" href="https://github.com/efloresaraya/MPHBS-SARSA-information-exchange" target="_blank" rel="noopener">Ver proyecto →</a>
           </article>
           <article class="card reveal">
             <span class="tag">Visión embebida</span>
-            <h3>Cámaras inteligentes ESP32-P4</h3>
-            <p>Transmisión de video en color en tiempo real y webcam USB plug-and-play con sensor OV5647: la base para visión por computadora en el borde.</p>
-            <a class="more" href="https://github.com/efloresaraya/esp32p4-ov5647-color-stream" target="_blank" rel="noopener">Ver proyecto →</a>
+            <h3>Cámaras inteligentes embebidas</h3>
+            <p>Transmisión de video en color en tiempo real y webcam USB plug-and-play: la base para visión por computadora en el borde.</p>
           </article>
           <article class="card reveal">
             <span class="tag">Herramientas para agentes</span>
             <h3>Suite Enki</h3>
-            <p>Herramientas de línea de comandos para que agentes de IA programen y prueben hardware: ESP32, FPGA, MATLAB e instrumentos de laboratorio.</p>
-            <a class="more" href="https://github.com/efloresaraya/matlab-cli" target="_blank" rel="noopener">Ver proyecto →</a>
+            <p>Herramientas de línea de comandos para que agentes de IA programen y prueben hardware: microcontroladores, FPGA, MATLAB e instrumentos de laboratorio.</p>
           </article>
           <article class="card reveal next">
             <span class="tag">Próximamente</span>
@@ -737,7 +736,6 @@
             <span>O escríbenos por LinkedIn:</span>
             <a href="https://www.linkedin.com/in/mullerercoli" target="_blank" rel="noopener">Antonio</a>
             <a href="https://www.linkedin.com/in/emilio-f-818a45425" target="_blank" rel="noopener">Emilio</a>
-            <a href="https://github.com/efloresaraya" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
       </div>
@@ -778,6 +776,15 @@
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Placa 3D: se descarga recién cuando la sección está cerca; si falla, queda la imagen fija
+    const placa = document.getElementById('placa3d');
+    const ioPlaca = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      ioPlaca.disconnect();
+      import('./assets/placa3d.js').then(m => m.montar(placa)).catch(() => {});
+    }, { rootMargin: '600px' });
+    ioPlaca.observe(placa);
 
     // Formulario de contacto → Google Apps Script (ver apps-script/INSTRUCCIONES.md)
     const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzyRkBJWMB8HvnZn-7zqeMuEns02bV8fF-kV3TvYTNGHX5o6Z_egemNpykN9GnuWLQP/exec';

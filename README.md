@@ -23,7 +23,7 @@ git push -u origin main
 Busca en `index.html`:
 
 - **Equipo**: tarjetas de Antonio y Emilio en la sección `#equipo`.
-- **Contacto**: botones a los LinkedIn de los fundadores y al GitHub, en la sección `#contacto`.
+- **Contacto**: botones a los LinkedIn de los fundadores, en la sección `#contacto`.
 - **Servicios**: las seis tarjetas de la sección `#servicios`.
 - **Colores**: variables `--accent` y `--accent-2` al inicio del `<style>`.
 
